@@ -1,0 +1,6 @@
+
+-- EN ---
+To start the Bank Application just double click the run.bat file.
+
+-- PT -- 
+Para começar a aplicação do Banco faça duplo clique sobre o ficheiro run.bat
